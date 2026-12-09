@@ -23,7 +23,11 @@ const CONFIG = {
   HEO_SITE_CREATE_TIME: '2026-01-21', // 建站日期，用于计算网站运行的第几天
 
   // 首页顶部通知条滚动内容，如不需要可以留空 []
-
+  HEO_NOTICE_BAR: [],                    // 不需要通知条
+  HEO_HERO_CATEGORY_1: {},               // 不显示分类按钮
+  HEO_HERO_CATEGORY_2: {},
+  HEO_HERO_CATEGORY_3: {},
+  HEO_HERO_RECOMMEND_POST_TAG: '',       // 见下文说明
   // 英雄区左右侧组件颠倒位置
   HEO_HERO_REVERSE: false,
   // 博客主体区左右侧组件颠倒位置
